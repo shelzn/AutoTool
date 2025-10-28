@@ -1,0 +1,4 @@
+name: AutoTool
+version: '1.0.0'
+main: com.shelzndev.autotool.AutoTool
+api-version: '1.21'
